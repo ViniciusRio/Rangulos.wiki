@@ -1,4 +1,4 @@
-# Inicío da documentação
+## Inicío da documentação
 
 Também ficará disponível o documento que estou editando para entregar a faculdade. Subindo aos poucos para o repositório.
 
