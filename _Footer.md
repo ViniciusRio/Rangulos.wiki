@@ -1,1 +1,0 @@
-Desenvolver um aplicativo que permita a realização de eventos caseiros alimentícios.
