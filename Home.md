@@ -1,4 +1,4 @@
-- Welcome to the Rangulos wiki!
+## Welcome to the Rangulos wiki!
 
 Repositório criado para finalizar meu curso Sistemas de Informação, assim como também servirá para o aprendizado. Será aqui que implementarei recursos que não sei ainda desenvolver e que sejam úteis à ideia.
 
