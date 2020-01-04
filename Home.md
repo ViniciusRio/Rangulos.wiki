@@ -1,4 +1,4 @@
-## Welcome to the Rangulos wiki!
+## Bem vindo ao Rangulos!
 
 Repositório criado para finalizar meu curso Sistemas de Informação (Uniron - RO), assim como também servirá para o aprendizado. Será aqui que implementarei recursos que não sei ainda desenvolver e que sejam úteis à ideia.
 
