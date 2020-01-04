@@ -1,0 +1,5 @@
+ANGULAR
+
+Angular é um framework Typescript mantido pela Google e permite o desenvolvimento com componentes que auxilia na construção de aplicações mobile, desktop e web (2019, Booth). 
+
+Angular construir interfaces utilizando HTML, CSS e Typescript. Permitindo assim a otimização do desenvolvimento front-end com: Componentes, são a parte mais básico de interface do Angular, é lá que é instanciada elementos para serem usados nas visualizações; Templates, manipulando o que o usuário pode ver e também o que poderá fazer com a instância anteriormente criada, como modificar o HTML com alguma lógica aplicada antes mesmo de ser mostrado algo para o usuário, como utilizar pipes para exibir o valor no estilo de de moeda ao invès de um simples número; Diretivas, as duas propriedades anteriormente citadas também são diretivas, elas também podem alterar via DOM (Document Object Model) o layout da página, além de modificar a aparência ou o comportamento de um determinado elemento ou outra directiva; Rotas, permitindo a navegação entre as visualizações permitindo, por exemplo, passar parâmetros e também a organização hierárquica das rotas  etc. 
